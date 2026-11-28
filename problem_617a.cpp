@@ -6,4 +6,4 @@ int main() {
     cin >> x;
     cout << (x + 5-1) / 5 << "\n";
     return 0;
-}
+}//submitted 
